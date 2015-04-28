@@ -8,3 +8,7 @@ Daggermaws- Red, bloody stains, rough wood
 Bloodrunners- Green, leaves, bamboo paneling
 Coppertails- Bronze or grey, cogs or tools, riveted metal
 Gildclaws- Gold or white or cream, coins, silk
+
+Integrate pals into the game- have small head-shot images as just other gnolls in the clan. Use them for the socialise activity. 
+The socialise activity will be small snippets of idle talk about things that have happened recently, upcoming things and rumours. 
+It would be good to see if this can be done procedural with personality attributes and randomly chosen heads. Something like "have you heard about so and so?" if(personality.informed) "Yes! [blah blah]" else "No, do go on." "Well, [blah blah]"
