@@ -1,7 +1,7 @@
 These are events that will affect everyone in the story and will happen regardless of other things.
 
 1. Initiation cerimony
- * Player meets all leaders, friend, rival and maybe datables
+* Player meets all leaders, friend, rival and maybe datables
 2. Convoy ambush
   * Carried out by Daggermaws and Bloodrunners in a rivalry that blinds them to some of the details of the convoy.
 3. Discovery of Prince
